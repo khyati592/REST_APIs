@@ -1,0 +1,21 @@
+h1{
+   color:maroon; 
+}
+.post{
+    background-color: blanchedalmond;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 1rem;
+    border: 0.5rem solid black;
+}
+.user{
+    font-style: italic;
+    color:blue;
+}
+.content{
+   color:green;
+}
+.a{
+    color:orange;
+    text-decoration: none;
+}
